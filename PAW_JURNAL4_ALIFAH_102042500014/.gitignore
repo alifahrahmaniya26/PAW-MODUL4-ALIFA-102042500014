@@ -21,3 +21,7 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+/*
+!PAW_JURNAL4_ALIFAH_102042500014/
+!PAW_MODUL4_ALIFAH_102042500014/
+!.gitignore
