@@ -38,7 +38,3 @@ Thumbs.db
 *.bak
 *.temp
 /starter-code/
-/*
-!PAW_JURNAL4_ALIFAH_102042500014/
-!PAW_MODUL4_ALIFAH_102042500014/
-!.gitignore
